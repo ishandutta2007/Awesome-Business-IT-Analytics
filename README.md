@@ -1,2 +1,78 @@
 # Awesome-Business-IT-Analytics
 
+# Top Business & IT Analytics Ecosystem
+
+<div align="center">
+
+<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+[![Awesome](https://awesome.re)](https://github.com)
+[![GitHub_Stars](https://shields.io)](https://github.com)
+[![GitHub forks](https://shields.io)](https://github.com)
+[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
+[![License: MIT](https://shields.io)](LICENSE)
+<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+
+</div>
+
+---
+
+# 🚀 Awesome Business & IT Analytics
+
+> 🌟 A curated directory of leading enterprise Business Intelligence (BI) platforms, product & digital experience analytics suites, AI-driven natural-language BI tools, open-source BI & SQL visualization platforms, self-hosted product analytics engines, and semantic metric layers for **Executive Dashboards**, **Self-Service Data Exploration**, and **IT-to-Business Telemetry**.
+
+---
+
+## 📌 Overview
+
+As modern enterprises unify warehouse BI, product usage funnels, and real-time IT operational telemetry into governed semantic layers and AI-assisted natural-language exploration, **Business & IT Analytics Platforms** bridge raw cloud data warehouses and application logs with executive KPIs.
+
+This repository tracks the end-to-end business intelligence, product analytics, and IT observability analytics stack:
+- ☁️ **SaaS / Hosted Platforms**: Enterprise BI & semantic modeling titans (**Microsoft Power BI**, **Salesforce Tableau**, **Google Cloud Looker**, **Qlik Cloud**, **Domo**), cloud-native spreadsheet & AI BI leaders (**Sigma Computing**, **ThoughtSpot**), product & behavioral analytics platforms (**Amplitude**, **Mixpanel**), and IT-to-business observability analytics (**Dynatrace Business Analytics**).
+- 🛠️ **Open-Source GitHub Projects**: Self-hosted BI & SQL dashboarding suites (**Apache Superset**, **Metabase**, **Grafana**, **Redash**, **Lightdash**, **Evidence**, **Davinci**), open-source product & web analytics platforms (**PostHog**, **Plausible**, **Umami**, **Matomo**, **Countly**), semantic & headless BI metric engines (**Cube**, **MetricFlow / dbt**), and embedded OLAP/notebook visualization tools (**Apache ECharts**, **Streamlit**, **Rill Data**, **KNIME**).
+- 📑 **Analytics & Semantic Standards**: Open query and visualization standards (`OpenTelemetry`, `SQL / ANSI SQL`, `Apache Arrow Flight`, `MDX / XMLA`, `Semantic Layer YAML`) enabling governed metric definitions and cross-warehouse interoperability.
+
+---
+
+## 📑 Table of Contents
+
+- [💡 What is Business & IT Analytics?](#-what-is-business--it-analytics)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚖️ Disclaimer](#️-disclaimer)
+
+---
+
+## 💡 What is Business & IT Analytics?
+
+| Discipline / Layer | Data & Query Architecture | Primary Focus |
+|:---|:---|:---|
+| **Enterprise & Cloud-Native BI** | Semantic Layers + Warehouse SQL Pushdown | 📊 Modeling governed metrics (`LookML`, `DAX`, `Sigma`) and delivering interactive dashboards, ad-hoc spreadsheet exploration, and NLQ search (`Power BI`, `Tableau`, `Looker`, `Sigma`, `ThoughtSpot`). |
+| **Product & IT Business Analytics** | Event Streams + Real-Time Observability | ⚡ Tracking user funnels, retention cohorts, conversion rates, and tying IT infrastructure performance directly to revenue KPIs (`Amplitude`, `Mixpanel`, `Dynatrace`). |
+| **Open-Source BI & Self-Hosted Analytics** | Self-Hosted Web Apps + ClickHouse/Postgres | 🛠️ Deploying sovereign SQL/visual BI portals (`Apache Superset`, `Metabase`, `Grafana`, `Lightdash`) and privacy-first product analytics (`PostHog`, `Umami`, `Plausible`) with zero seat lock-in. |
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+> The global Business Intelligence (BI), analytics, and product/IT observability market exceeds **$35 billion** annually and is rapidly reshaping around **AI-driven natural language querying** and **cloud data warehouse pushdown** (`Snowflake`, `Databricks`, `BigQuery`). Incumbent BI suites (**Power BI**, **Tableau**, **Looker**, **Qlik Cloud**, **Domo**) face surging competition from spreadsheet-native **Sigma Computing**, AI search pioneer **ThoughtSpot**, and product analytics leaders **Amplitude** and **Mixpanel**—while **Apache Superset**, **Metabase**, **Grafana**, and **PostHog** lead a thriving open-source analytics movement.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+Below is a detailed comparison of commercial SaaS platforms for Business Intelligence, Product Analytics, and IT-to-Business Analytics. Companies are **sorted by size (market cap/valuation/revenue, descending)**:
+
+| Product | Company Size (Market Cap / Valuation / Revenue) | Focus & Core Features | Supported Data Sources & Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+|:---|:---|:---|:---|:---|:---|
+| **[Microsoft Power BI](https://microsoft.com)** | **~$3.1T+ Parent Market Cap** (NASDAQ: MSFT; $245B+ Microsoft annual revenue) | 🟨 Market-leading enterprise BI and data visualization suite integrated with Microsoft 365, **Microsoft Fabric**, DAX semantic modeling, and Copilot AI insights. | 200+ connectors (Azure, SQL Server, Snowflake, BigQuery, Excel, Salesforce) | **$0/month** (Power BI Free desktop/personal); **$10/user/month** (Pro); **$20/user/month** (Premium Per User) | **Permanent Free Tier** (Power BI Desktop & personal Fabric workspace at $0/mo) |
+| **[Looker (Google Cloud)](https://google.com)** | **~$2.2T+ Parent Market Cap** (NASDAQ: GOOGL; $40B+ Google Cloud annual run rate) | 🔵 Semantic-layer-first enterprise BI platform powered by **LookML** version-controlled data modeling, embedded analytics, and Gemini in Looker. | BigQuery, Snowflake, Redshift, Databricks, PostgreSQL, 60+ SQL dialects | **Custom enterprise pricing** (Platform base fee starting **~$3,000–$5,000/month** + per-user viewer/developer seats) | **Permanent Free Tier** for **Looker Studio** (self-service BI); 30-day enterprise demo for Looker |
+| **[Tableau (Salesforce)](https://tableau.com)** | **~$280B+ Parent Market Cap** (NYSE: CRM; $35B+ Salesforce annual revenue) | 📊 Industry-defining visual analytics platform featuring drag-and-drop VizQL exploration, **Tableau Pulse** AI metrics, Tableau Prep, and enterprise governance. | Snowflake, Databricks, BigQuery, Salesforce, SQL databases, flat files | **$15/user/month** (Viewer); **$42/user/month** (Explorer); **$75/user/month** (Creator, billed annually) | **Free Tableau Public** (unlimited public visualizations) + **14-day free trial** of Tableau Cloud |
+| **[Dynatrace Business Analytics](https://dynatrace.com)** | **~$16B+ Market Cap** (NYSE: DT; $1.6B+ annual revenue) | ⚡ Real-time IT-to-business observability platform uniting **Grail** data lakehouse, **Smartscape** topology, and **Davis AI** to track live business events, orders, and SLA revenue impact. | OpenTelemetry, distributed traces, logs, RUM business events, cloud metrics | **Consumption-based DPS** (Starts **~$0.08/hour** per 8 GiB host + Grail ingest/query pricing) | **15-day free trial** with full access to Business Analytics, Grail, and Davis AI |
+| **[Qlik Cloud Analytics](https://qlik.com)** | **~$10B+ Valuation** (PE-backed by Thoma Bravo; $1.3B+ annual revenue) | 🟢 Associative analytics engine enabling multi-dimensional in-memory exploration, **Qlik Answers** generative AI, AutoML, and Talend data integration. | Associative in-memory engine + Snowflake, Databricks, SAP, Salesforce, SQL | **$825/month** (Standard tier for 10 full users + data capacity); **$2,750/month** (Premium) | **14-day free trial** of Qlik Cloud Analytics with sample datasets and AI assistants |
+| **[Sigma Computing](https://sigmacomputing.com)** | **$1.5B+ Valuation** ($500M+ raised, Series D unicorn) | 🧮 Cloud-native BI and analytics platform with a familiar **spreadsheet interface** built directly on cloud data warehouses (`Snowflake`, `Databricks`, `BigQuery`) with write-back. | Live pushdown to Snowflake, Databricks, BigQuery, Redshift, PostgreSQL | **Custom / Tiered pricing** (Starts **~$300–$500/month** base + per-Creator/Explorer seat pricing) | **14-day free trial** with live warehouse connection and spreadsheet workbook builder |
+| **[ThoughtSpot](https://thoughtspot.com)** | **$4.2B Valuation** ($674M+ raised, Series F unicorn) | 🔍 AI-powered self-service analytics platform (**Spotter** AI analyst) allowing business users to ask natural-language questions directly against cloud data warehouses. | Snowflake, Databricks, BigQuery, Redshift, Starburst, PostgreSQL | **$25/user/month** (Essentials, 5 users = $125/mo); **$50/user/month** (Pro); custom Enterprise | **14-day free trial** with full natural-language AI search and Liveboards |
