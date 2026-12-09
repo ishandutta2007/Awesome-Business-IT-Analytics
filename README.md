@@ -14,19 +14,15 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-[![Awesome](https://awesome.re)](https://github.com)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-IT-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-IT-Analytics/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-IT-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-IT-Analytics/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -186,6 +182,22 @@ Below is a detailed comparison of commercial SaaS platforms for Business Intelli
 ## 🔍 Keywords & Topics
 
 `business-intelligence` · `product-analytics` · `data-visualization` · `semantic-layer` · `open-source-bi` · `self-hosted-analytics` · `sql-dashboards` · `it-observability` · `enterprise-bi` · `awesome-list`
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-IT-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-IT-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Business & IT Analytics**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your data, BI, and analytics community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
