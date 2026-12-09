@@ -1,3 +1,9 @@
+<div align="center">
+
+![Awesome Business & IT Analytics Banner](assets/banner.svg)
+
+</div>
+
 # Awesome-Business-IT-Analytics
 
 ## Top Business & IT Analytics Ecosystem
@@ -118,7 +124,7 @@ This repository tracks the end-to-end business intelligence, product analytics, 
 
 
 
-> The global Business Intelligence (BI), analytics, and product/IT observability market exceeds **$35 billion** annually and is rapidly reshaping around **AI-driven natural language querying** and **cloud data warehouse pushdown** (`Snowflake`, `Databricks`, `BigQuery`). Incumbent BI suites (**Power BI**, **Tableau**, **Looker**, **Qlik Cloud**, **Domo**) face surging competition from spreadsheet-native **Sigma Computing**, AI search pioneer **ThoughtSpot**, and product analytics leaders **Amplitude** and **Mixpanel**—while **Apache Superset**, **Metabase**, **Grafana**, and **PostHog** lead a thriving open-source analytics movement.
+> The global Business Intelligence (BI), analytics, and product/IT observability market exceeds **$35 billion** annually and is **moderately fragmented** rather than winner-take-all—split across enterprise BI suites (**Power BI**, **Tableau**, **Looker**, **Qlik Cloud**, **Domo**), cloud-native spreadsheet & AI BI challengers (**Sigma Computing**, **ThoughtSpot**), product analytics leaders (**Amplitude**, **Mixpanel**), and a thriving open-source ecosystem (**Apache Superset**, **Metabase**, **Grafana**, **PostHog**).
 
 
 
@@ -151,3 +157,42 @@ Below is a detailed comparison of commercial SaaS platforms for Business Intelli
 | **[ThoughtSpot](https://thoughtspot.com)** | **$4.2B Valuation** ($674M+ raised, Series F unicorn) | 🔍 AI-powered self-service analytics platform (**Spotter** AI analyst) allowing business users to ask natural-language questions directly against cloud data warehouses. | Snowflake, Databricks, BigQuery, Redshift, Starburst, PostgreSQL | **$25/user/month** (Essentials, 5 users = $125/mo); **$50/user/month** (Pro); custom Enterprise | **14-day free trial** with full natural-language AI search and Liveboards |
 
 | **[Sigma Computing](https://sigmacomputing.com)** | **$1.5B+ Valuation** ($500M+ raised, Series D unicorn) | 🧮 Cloud-native BI and analytics platform with a familiar **spreadsheet interface** built directly on cloud data warehouses (`Snowflake`, `Databricks`, `BigQuery`) with write-back. | Live pushdown to Snowflake, Databricks, BigQuery, Redshift, PostgreSQL | **Custom / Tiered pricing** (Starts **~$300–$500/month** base + per-Creator/Explorer seat pricing) | **14-day free trial** with live warehouse connection and spreadsheet workbook builder |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category & Focus | Tech Stack |
+|:---|:---|:---|:---|
+| 📈 **[Grafana](https://github.com/grafana/grafana)** | [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | Operational & IT-to-Business observability dashboards, metrics, logs, and alerting | Go, TypeScript, React |
+| 📊 **[Apache Superset](https://github.com/apache/superset)** | [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | Enterprise-grade cloud-native BI, SQL Lab, and interactive data visualization platform | Python, TypeScript, React |
+| ⚡ **[Apache ECharts](https://github.com/apache/echarts)** | [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers) | Powerful, interactive charting and data visualization library for web applications | TypeScript, JavaScript |
+| 🚀 **[Streamlit](https://github.com/streamlit/streamlit)** | [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers) | Rapidly build and share interactive data apps and analytics dashboards in Python | Python, TypeScript |
+| 🔎 **[Metabase](https://github.com/metabase/metabase)** | [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | Self-service BI and embedded analytics with visual query builder and SQL editor | Clojure, TypeScript, React |
+| 🦔 **[PostHog](https://github.com/PostHog/posthog)** | [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers) | All-in-one open-source product analytics, session replay, feature flags, and A/B testing | Python, TypeScript, ClickHouse |
+| 🕊️ **[Umami](https://github.com/umami-software/umami)** | [![GitHub stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers) | Simple, fast, privacy-focused open-source web & product analytics alternative to GA | TypeScript, Next.js, PostgreSQL |
+| 🛡️ **[Plausible Analytics](https://github.com/plausible/analytics)** | [![GitHub stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers) | Lightweight, cookie-free, privacy-first web analytics platform | Elixir, ClickHouse, PostgreSQL |
+| 🔴 **[Redash](https://github.com/getredash/redash)** | [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers) | Connect to any data source, query with SQL, visualize, and share dashboards | Python, JavaScript |
+| 🌐 **[Matomo](https://github.com/matomo-org/matomo)** | [![GitHub stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers) | Full-featured open-source web & digital experience analytics with 100% data ownership | PHP, MySQL, JavaScript |
+| 🧊 **[Cube](https://github.com/cube-js/cube)** | [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers) | Universal semantic layer and headless BI API for data warehouses | Rust, TypeScript, JavaScript |
+| 💡 **[Lightdash](https://github.com/lightdash/lightdash)** | [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers) | Open-source BI platform built natively for `dbt` projects and semantic metrics | TypeScript, React, PostgreSQL |
+| 📝 **[Evidence](https://github.com/evidence-dev/evidence)** | [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers) | Business Intelligence as code: build data reports and dashboards with SQL + Markdown | TypeScript, SvelteKit, DuckDB |
+| ⚡ **[Rill Data](https://github.com/rilldata/rill)** | [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers) | Fast operational BI dashboards powered by embedded DuckDB and ClickHouse | Go, TypeScript, DuckDB |
+
+---
+
+## 🔍 Keywords & Topics
+
+`business-intelligence` · `product-analytics` · `data-visualization` · `semantic-layer` · `open-source-bi` · `self-hosted-analytics` · `sql-dashboards` · `it-observability` · `enterprise-bi` · `awesome-list`
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new Business Intelligence, Product Analytics, or Open-Source BI tool.
+
+## ⚖️ Disclaimer
+
+Pricing, market cap, and valuation figures are approximate and subject to change. Always verify current pricing directly with each vendor.
